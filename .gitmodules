@@ -1,0 +1,3 @@
+[submodule "eew-renderer-proto"]
+	path = eew-renderer-proto
+	url = https://github.com/EEWBot/eew-renderer-proto.git
